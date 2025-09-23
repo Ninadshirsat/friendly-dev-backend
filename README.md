@@ -54,22 +54,22 @@ env
 
 ## Strapi Secret
 
-### Generate a secure string: `openssl rand -base64 32`
+## Generate a secure string: `openssl rand -base64 32`
 
 APP_KEYS=<Your_Strapi_App_Keys>
 
-### Database configuration (SQLite for development)
+## Database configuration (SQLite for development)
 
 DATABASE_CLIENT=sqlite
 DATABASE_FILENAME=.tmp/data.db
 
-### Cloudinary Credentials
+## Cloudinary Credentials
 
 CLOUDINARY_NAME=<Your_Cloudinary_Cloud_Name>
 CLOUDINARY_KEY=<Your_Cloudinary_API_Key>
 CLOUDINARY_SECRET=<Your_Cloudinary_API_Secret>
 
-### PostgreSQL (Neon) for production
+## PostgreSQL (Neon) for production
 
 DATABASE_URL=<Your_Neon_PostgreSQL_URL>
 
